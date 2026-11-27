@@ -1,0 +1,7 @@
+SERVICIOS DE PETCO
+==================
+1. Ducha - $150
+2. Corte de unas - $100
+3. Ducha y corte - $220
+4. Consulta - $250
+5. Vacunacion - $350

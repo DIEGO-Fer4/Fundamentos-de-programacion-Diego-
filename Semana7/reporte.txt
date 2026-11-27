@@ -1,0 +1,42 @@
+
+COMPROBANTE DE PETCO
+====================
+Usuario: Diego
+Fecha: 27/11/2026
+Nombre del perro: Chop
+Nombre del dueño: Diego
+Edad: 4 anos
+Motivo de consulta: Huele horrible
+Servicio: Ducha
+Precio: $150
+Total a pagar: $150
+Registro realizado correctamente.
+====================
+
+COMPROBANTE DE PETCO
+====================
+Usuario: Carlos
+Fecha: 30/12/2026
+Nombre del perro: Tobby
+Nombre del dueño: Carlos
+Edad: 11 anos
+Motivo de consulta: Me razguña por las uñas largas que tiene
+Servicio: Corte de unas
+Precio: $100
+Total a pagar: $100
+Registro realizado correctamente.
+====================
+
+COMPROBANTE DE PETCO
+====================
+Usuario: Santi
+Fecha: 02/06/2027
+Nombre del perro: Colly
+Nombre del dueño: Santi
+Edad: 5 anos
+Motivo de consulta: Tiene moquillo
+Servicio: Consulta
+Precio: $250
+Total a pagar: $250
+Registro realizado correctamente.
+====================

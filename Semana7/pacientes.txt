@@ -1,0 +1,3 @@
+Perro: Chop | Dueno: Diego | Edad: 4
+Perro: Tobby | Dueno: Carlos | Edad: 11
+Perro: Colly | Dueno: Santi | Edad: 5

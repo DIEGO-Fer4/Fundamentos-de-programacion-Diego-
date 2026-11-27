@@ -1,0 +1,3 @@
+Usuario: Diego | Fecha: 27/11/2026 | Paciente: Chop | Servicio: Ducha | Total: $150
+Usuario: Carlos | Fecha: 30/12/2026 | Paciente: Tobby | Servicio: Corte de unas | Total: $100
+Usuario: Santi | Fecha: 02/06/2027 | Paciente: Colly | Servicio: Consulta | Total: $250

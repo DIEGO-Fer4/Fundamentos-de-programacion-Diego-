@@ -609,3 +609,83 @@ def confirmar_continuar():
 
             print("Respuesta incorrecta.")
             print("Escribe s o n.")
+
+def menu_principal():  # Función que muestra el menu principal y permite seleccionar opciones
+
+    continuar = True
+
+    while continuar:
+
+        print("\n")
+        print("================================")
+        print("        MENU PRINCIPAL")
+        print("================================")
+
+        print("Usuario:", usuario)
+
+        print("1. Registrar paciente")
+        print("2. Consultar paciente")
+        print("3. Agregar observacion")
+        print("4. Mostrar archivos")
+        print("5. Salir")
+
+        print("================================")
+
+        opcion = input(
+            "Selecciona una opcion: "
+        ).strip()
+
+        if opcion == "1":
+
+            registrar_paciente()
+
+        elif opcion == "2":
+
+            consultar_pacientes()
+
+        elif opcion == "3":
+
+            agregar_observacion()
+
+        elif opcion == "4":
+
+            mostrar_archivos()
+
+        elif opcion == "5":
+
+            print("\nGracias por utilizar PETCO, a seguir movimiento la colita.")  # Mensaje de despedida al salir del sistema
+            print("WOOF!")
+
+            continuar = False
+
+        else:
+
+            print("Opcion incorrecta.")
+            print("Selecciona una opcion del 1 al 5.")
+
+        if opcion != "5" and opcion in ["1", "2", "3", "4"]:
+
+            continuar = confirmar_continuar()
+
+    print("\nSistema finalizado, Woof!")
+
+pantalla_carga()    # Se muestra la pantalla de carga
+
+preparar_archivos()
+
+print("\n========== IDENTIFICACION DEL USUARIO ==========")
+
+usuario = capturar_nombre(             # Se solicita el nombre que hara la cita
+    "Ingresa tu nombre de usuario para realizar la cita: "
+)
+
+print("\nBienvenido/a", usuario)
+print("Gracias por utilizar el sistema de PETCO, a seguir moviendo la colita.")
+
+print("\n========== FECHA DE LA CITA ==========")
+
+Fecha = capturar_fecha()      # Se solicita y registra la fecha
+
+print("\nFecha registrada:", fecha_texto())
+
+menu_principal()    # Se muestra el menu principal y se inicia el sistema de registro de pacientes y citas en PETCO

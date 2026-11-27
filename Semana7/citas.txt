@@ -1,0 +1,4 @@
+Usuario que registro la cita: Diego | Fecha: 27/11/2026 | Perro: Chop | Dueno: Diego | Edad: 4 | Motivo: Huele horrible | Servicio: Ducha | Precio: $150
+Usuario que registro la cita: Carlos | Fecha: 30/12/2026 | Perro: Tobby | Dueno: Carlos | Edad: 11 | Motivo: Me razguña por las uñas largas que tiene | Servicio: Corte de unas | Precio: $100
+Usuario que registro la cita: Santi | Fecha: 02/06/2027 | Perro: Colly | Dueno: Santi | Edad: 5 | Motivo: Tiene moquillo | Servicio: Consulta | Precio: $250
+Usuario: Santi | Observacion para Colly: Huele muy bien las instalaciones, solo que son algo chicas
